@@ -21,14 +21,14 @@ msgid "Available Scripts"
 msgstr "Beschikbare scripts"
 
 msgid "Close"
-msgstr "Dichtbij"
+msgstr "Sluiten"
 
 msgid "Del Line"
 msgstr "Del Lijn"
 
 #, fuzzy
-msgid "Description:\\\\\\\\n"
-msgstr "Beschrijving:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
+msgid "Description:\n"
+msgstr "Beschrijving:\n"
 
 msgid "Download"
 msgstr "Downloaden"
@@ -52,7 +52,7 @@ msgid "Execution completed!"
 msgstr "Uitvoering voltooid!"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "File Commander - Addon"
 msgstr "Bestandscommandant - Add-on"
@@ -79,7 +79,7 @@ msgid "Remove all scripts from folder?"
 msgstr "Alle scripts uit de map verwijderen?"
 
 msgid "Save"
-msgstr "Redden"
+msgstr "Opslaan"
 
 msgid "Script Executor %s"
 msgstr "Scriptuitvoerder %s"
