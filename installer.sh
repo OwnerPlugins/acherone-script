@@ -3,8 +3,8 @@
 ## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/acherone-script/main/installer.sh -O - | /bin/sh
 
 ## Only This 2 lines to edit with new version ######
-version='1.4'
-changelog='Fix Security E2'
+version='1.5'
+changelog='- Translations repaired: no more crashes in some languages\n- Plugin much smaller: damaged language files removed'
 ##############################################################
 
 TMPPATH=/tmp/acherone-install

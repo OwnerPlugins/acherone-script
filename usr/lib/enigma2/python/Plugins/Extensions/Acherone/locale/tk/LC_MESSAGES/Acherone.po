@@ -26,8 +26,8 @@ msgid "Del Line"
 msgstr ""
 
 #, fuzzy
-msgid "Description:\\\\\\\\n"
-msgstr "Düşündiriş: \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ n"
+msgid "Description:\n"
+msgstr "Düşündiriş: \\ n\n"
 
 msgid "Download"
 msgstr "Göçürip al"
@@ -39,10 +39,10 @@ msgid "Download completed successfully!"
 msgstr "Göçürip almak üstünlikli tamamlandy!"
 
 msgid "Error opening log viewer: %s"
-msgstr "Logurnal görkezijisini açmakda säwlik:% s"
+msgstr "Logurnal görkezijisini açmakda säwlik:%s"
 
 msgid "Error while running (Code: %d)"
-msgstr "Işleýän wagtyňyz säwlik (Kod:% d)"
+msgstr "Işleýän wagtyňyz säwlik (Kod:%d)"
 
 msgid "Execute Script Selected?"
 msgstr "Scriptazgy saýlananmy?"
@@ -63,7 +63,7 @@ msgid "Log file not found!"
 msgstr "Faýl tapylmady"
 
 msgid "Network error: %s"
-msgstr "Tor ýalňyşlygy:% s"
+msgstr "Tor ýalňyşlygy:%s"
 
 msgid "Openscript by Lululla"
 msgstr "Lululla tarapyndan açylan ýazgy"
@@ -81,7 +81,7 @@ msgid "Save"
 msgstr "Saklaň"
 
 msgid "Script Executor %s"
-msgstr "Scriptazgy ýerine ýetiriji% s"
+msgstr "Scriptazgy ýerine ýetiriji%s"
 
 msgid "Script not found!"
 msgstr "Scriptazgy tapylmady"
